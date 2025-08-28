@@ -1,0 +1,15 @@
+```python
+import random
+
+tasks = ["Do the laundry", "Buy groceries", "Clean the house", "Finish homework"]
+random.shuffle(tasks)
+
+for idx, task in enumerate(tasks):
+    print(f"Task {idx+1}: {task}")
+
+x = random.randint(1, 100)
+y = random.randint(1, 100)
+z = x + y
+
+print(f"{x} + {y} = {z}")
+```
